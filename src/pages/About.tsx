@@ -9,16 +9,18 @@ const About = () => {
 
           <div className="grid md:grid-cols-3 gap-12 mb-12">
             <div className="md:col-span-1">
-              <div className="aspect-square rounded-2xl bg-muted overflow-hidden max-w-xs mx-auto md:max-w-none flex items-center justify-center p-12">
+              <div className="relative rounded-2xl bg-muted overflow-hidden max-w-xs mx-auto md:max-w-none">
+                {/* padding-bottom spacer keeps the box square on browsers without aspect-ratio support */}
+                <div className="pb-[100%]" aria-hidden="true" />
                 <img
                   src="/logo.png"
                   alt="Chilute"
-                  className="max-h-full w-auto object-contain opacity-80 block dark:hidden"
+                  className="absolute inset-0 h-full w-full object-contain p-12 opacity-80 block dark:hidden"
                 />
                 <img
                   src="/logo-dark.png"
                   alt="Chilute"
-                  className="max-h-full w-auto object-contain opacity-80 hidden dark:block"
+                  className="absolute inset-0 h-full w-full object-contain p-12 opacity-80 hidden dark:block"
                 />
               </div>
             </div>
