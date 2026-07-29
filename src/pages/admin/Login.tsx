@@ -5,6 +5,7 @@ import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const Login = () => {
   const { signIn, session } = useAuth();
@@ -40,6 +41,9 @@ const Login = () => {
 
   return (
     <div className="min-h-screen flex items-center justify-center px-6 fade-in">
+      <div className="fixed top-4 right-4">
+        <ThemeToggle />
+      </div>
       <div className="w-full max-w-sm">
         <Link
           to="/"

@@ -27,6 +27,24 @@
     <meta name="twitter:title" content="Chilute." />
     <meta name="twitter:description" content="Тууллын тэмдэглэл" />
     <meta name="twitter:image" content="https://chilute-space.vercel.app/favicon.png" />
+
+    <!-- Темийг зурагдахаас өмнө тавина — хуудас бүр (админ ч) анхнаасаа зөв өнгөтэй байна. -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var dark = saved
+            ? saved === "dark"
+            : window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (dark) {
+            document.documentElement.classList.add("dark");
+            document
+              .querySelector('meta[name="theme-color"]')
+              .setAttribute("content", "#181d25");
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
 
   <body>

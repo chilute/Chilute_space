@@ -3,6 +3,7 @@ import { Link, NavLink, useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { LogOut } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const navItems = [
   { to: "/admin", label: "Хяналтын самбар", end: true },
@@ -50,10 +51,11 @@ const AdminLayout = ({ children }: { children: ReactNode }) => {
               ))}
             </div>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3 sm:gap-4">
             <span className="hidden md:inline text-xs text-muted-foreground">
               {user?.email}
             </span>
+            <ThemeToggle />
             <button
               onClick={handleSignOut}
               className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors"
