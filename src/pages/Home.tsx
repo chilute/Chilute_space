@@ -29,7 +29,7 @@ const Home = () => {
         <div className="space-y-12">
           <h2 className="text-2xl font-light text-muted-foreground">Сүүлийн бичвэрүүд</h2>
 
-          <Feed essays={essays} notes={notes} limit={4} />
+          <Feed essays={essays} notes={notes} limit={4} trackViews />
 
           <div className="pt-8">
             <Link

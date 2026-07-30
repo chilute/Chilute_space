@@ -1,7 +1,7 @@
 import { lazy, Suspense, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { toast } from "sonner";
-import { Pencil, Trash2, Plus } from "lucide-react";
+import { Pencil, Trash2, Plus, Eye } from "lucide-react";
 import AdminLayout from "./AdminLayout";
 import { notesApi } from "@/lib/api";
 import type { Note, NoteInput } from "@/lib/database.types";
@@ -166,9 +166,15 @@ const NotesAdmin = () => {
               className="flex items-start justify-between gap-4 border-b border-border/50 pb-4"
             >
               <div className="min-w-0">
-                <p className="text-sm text-muted-foreground mb-1">
-                  {note.published_at.slice(0, 10)}
-                  {!note.published && " · ноорог"}
+                <p className="mb-1 flex items-center gap-3 text-sm text-muted-foreground">
+                  <span>
+                    {note.published_at.slice(0, 10)}
+                    {!note.published && " · ноорог"}
+                  </span>
+                  <span className="inline-flex items-center gap-1" title="Үзэлт">
+                    <Eye className="h-3.5 w-3.5" />
+                    {note.views ?? 0}
+                  </span>
                 </p>
                 <p className="text-foreground/90 line-clamp-2">
                   {note.content}

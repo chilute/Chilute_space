@@ -35,9 +35,11 @@ const Notes = () => {
           {notes?.map((note, index) => (
             <NoteCard
               key={note.id}
+              id={note.id}
               content={note.content}
               date={note.published_at}
               index={index}
+              trackView
             />
           ))}
         </div>

@@ -18,6 +18,7 @@ export interface Note {
   content: string;
   published: boolean;
   published_at: string;
+  views: number;
   created_at: string;
   updated_at: string;
 }

@@ -119,6 +119,14 @@ export const notesApi = {
     const { error } = await supabase.from("notes").delete().eq("id", id);
     if (error) throw error;
   },
+
+  // Үзэлтийг 1-ээр нэмэгдүүлнэ (нийтийн зочид дуудаж болно).
+  async incrementViews(id: string): Promise<void> {
+    const { error } = await supabase.rpc("increment_note_views", {
+      note_id: id,
+    });
+    if (error) throw error;
+  },
 };
 
 // ============================================================

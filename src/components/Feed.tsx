@@ -10,10 +10,12 @@ interface FeedProps {
   essays?: Essay[];
   notes?: Note[];
   limit?: number;
+  // Тэмдэглэлийн үзэлтийг тоолох эсэх. Нийтийн хуудсууд дээр л үнэн.
+  trackViews?: boolean;
 }
 
 // Нүүр болон админ самбарт хэрэглэгддэг эссэ + тэмдэглэлийн нэгдсэн урсгал.
-const Feed = ({ essays, notes, limit }: FeedProps) => {
+const Feed = ({ essays, notes, limit, trackViews = false }: FeedProps) => {
   const items: FeedItem[] = [
     ...(essays ?? []).map(
       (e): FeedItem => ({
@@ -43,9 +45,11 @@ const Feed = ({ essays, notes, limit }: FeedProps) => {
         ) : (
           <NoteCard
             key={item.key}
+            id={item.note.id}
             content={item.note.content}
             date={item.note.published_at}
             index={index}
+            trackView={trackViews}
           />
         ),
       )}
