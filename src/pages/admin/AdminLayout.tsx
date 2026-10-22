@@ -30,7 +30,7 @@ const AdminLayout = ({ children }: { children: ReactNode }) => {
               to="/"
               className="text-xl font-light tracking-tight opacity-70 hover:opacity-100 transition-opacity"
             >
-              Xeilys.
+              Xlys.
             </Link>
             <div className="hidden sm:flex items-center gap-6">
               {navItems.map((item) => (

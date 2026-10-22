@@ -16,8 +16,8 @@ export default defineConfig(() => ({
       registerType: "autoUpdate",
       includeAssets: ["favicon.png", "apple-touch-icon.png"],
       manifest: {
-        name: "Xeilys.",
-        short_name: "Xeilys",
+        name: "Xlys.",
+        short_name: "Xlys",
         description: "Тууллын тэмдэглэл",
         lang: "mn",
         // start_url-г зориуд хоослоно (plugin-ийн default "/"-г дарна).

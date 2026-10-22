@@ -14,12 +14,12 @@ const About = () => {
                 <div className="pb-[100%]" aria-hidden="true" />
                 <img
                   src="/logo.png"
-                  alt="Xeilys"
+                  alt="Xlys"
                   className="absolute inset-0 h-full w-full object-contain p-12 opacity-80 block dark:hidden"
                 />
                 <img
                   src="/logo-dark.png"
-                  alt="Xeilys"
+                  alt="Xlys"
                   className="absolute inset-0 h-full w-full object-contain p-12 opacity-80 hidden dark:block"
                 />
               </div>
