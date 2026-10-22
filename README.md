@@ -1,8 +1,8 @@
-# Xlys
+# Xeilys
 
 A quiet space where technology meets thought and silence speaks.
 
-![Xlys](docs/screenshot.png)
+![Xeilys](docs/screenshot.png)
 
 ## Tech stack
 
