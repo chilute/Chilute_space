@@ -26,7 +26,7 @@ const Layout = ({ children }: LayoutProps) => {
         <nav className="container max-w-3xl mx-auto px-6 py-6 sm:py-8 flex items-center justify-between">
           <Link
             to="/"
-            aria-label="Chilute — нүүр"
+            aria-label="Xeilys — нүүр"
             className="flex items-center gap-2.5 opacity-70 hover:opacity-100 transition-opacity duration-300"
           >
             <img
@@ -40,7 +40,7 @@ const Layout = ({ children }: LayoutProps) => {
               className="h-8 w-auto hidden dark:block"
             />
             <span className="text-xl sm:text-2xl font-light tracking-tight">
-              Chilute.
+              Xeilys.
             </span>
           </Link>
 

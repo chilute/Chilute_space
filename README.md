@@ -1,8 +1,8 @@
-# Chilute
+# Xeilys
 
 A quiet space where technology meets thought and silence speaks.
 
-![Chilute](docs/screenshot.png)
+![Xeilys](docs/screenshot.png)
 
 ## Tech stack
 

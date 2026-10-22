@@ -49,7 +49,7 @@ const Login = () => {
           to="/"
           className="block text-2xl font-light tracking-tight opacity-70 hover:opacity-100 transition-opacity mb-10 text-center"
         >
-          Chilute.
+          Xeilys.
         </Link>
         <h1 className="text-2xl font-light mb-8 text-center">Админ нэвтрэх</h1>
         <form onSubmit={handleSubmit} className="space-y-5">
