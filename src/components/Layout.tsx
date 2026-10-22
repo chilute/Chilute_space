@@ -106,7 +106,7 @@ const Layout = ({ children }: LayoutProps) => {
 
       <footer className="border-t border-border/50 mt-20 sm:mt-24">
         <div className="container max-w-3xl mx-auto px-6 py-8 text-center text-sm text-muted-foreground">
-          <p>~chx~</p>
+          <p>~xlys~</p>
         </div>
       </footer>
     </div>
