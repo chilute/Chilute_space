@@ -10,12 +10,14 @@ interface FeedProps {
   essays?: Essay[];
   notes?: Note[];
   limit?: number;
+  // Хэсэгчлэн ачаалах үед шинэ хэсгийн анимэйшн дахин эхнээс эхлэхийн тулд.
+  pageSize?: number;
   // Тэмдэглэлийн үзэлтийг тоолох эсэх. Нийтийн хуудсууд дээр л үнэн.
   trackViews?: boolean;
 }
 
 // Нүүр болон админ самбарт хэрэглэгддэг эссэ + тэмдэглэлийн нэгдсэн урсгал.
-const Feed = ({ essays, notes, limit, trackViews = false }: FeedProps) => {
+const Feed = ({ essays, notes, limit, pageSize, trackViews = false }: FeedProps) => {
   const items: FeedItem[] = [
     ...(essays ?? []).map(
       (e): FeedItem => ({
@@ -39,8 +41,9 @@ const Feed = ({ essays, notes, limit, trackViews = false }: FeedProps) => {
 
   return (
     <div className="space-y-8">
-      {visible.map((item, index) =>
-        item.kind === "essay" ? (
+      {visible.map((item, i) => {
+        const index = pageSize ? i % pageSize : i;
+        return item.kind === "essay" ? (
           <EssayCard key={item.key} essay={item.essay} index={index} />
         ) : (
           <NoteCard
@@ -51,8 +54,8 @@ const Feed = ({ essays, notes, limit, trackViews = false }: FeedProps) => {
             index={index}
             trackView={trackViews}
           />
-        ),
-      )}
+        );
+      })}
     </div>
   );
 };
