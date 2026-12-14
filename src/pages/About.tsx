@@ -49,17 +49,6 @@ const About = () => {
 
             </div>
           </div>
-
-          <div className="border-t border-border/50 pt-12">
-            <div className="space-y-3 text-muted-foreground">
-              <p className="text-sm">
-                Вебсайтыг хиймэл оюунаар бүтээлгэж,
-              </p>
-              <p className="text-sm">
-                Бичвэрийг хүний оюунаар бүтээв.
-              </p>
-            </div>
-          </div>
         </div>
       </div>
     </Layout>
